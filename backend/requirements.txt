@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+psycopg2-binary
+python-multipart
+pypdf
+nltk
+kafka-python
+python-dotenv
+google-generativeai
